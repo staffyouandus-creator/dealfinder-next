@@ -1,5 +1,9 @@
 # Registro degli aggiornamenti — DF-Project-Root
 
+## 26 dicembre 2026 — analytics attiva, correzione consenso candidata
+
+Owner installazione configurazione attiva 12:43 CET. 13/13 HTTP: sette superfici pubbliche con script e lingua, Account e Preferiti esclusi, JS identico, GET endpoint 405 no-store, config locale 403, Admin 401. Iubenda reale in sessione sintetica: assenza/rifiuto nessuna nuova misura, Accetta generale non espone purposes; il client resta fail-closed. Candidata due soli file CMP condivisi, consenso per finalità e soglia fissa di riacquisizione al 26/12 ore 12:41 CET, senza cambiare codici GA4/GTM o dati. 130/130 PHP 8.0.30; anteprima HTML modificata in memoria, CMP reale e Chromium, 4/4 scenari: nessuna scelta zero richieste, finalità 4 vera una POST intercettata (204 simulato), revoca e reload zero ulteriori POST. Nessuna scrittura live, DB/Admin ancora da verificare. Fonte privata candidata separata, sorgente installato 1.614 file invariato. 5.5.5 resta 2/4, macro 75%. [QA pubblica](https://github.com/staffyouandus-creator/DF-Project-QA/commit/939c692b76e929d8a00027cd13500860d2cd9eab).
+
 ## 26 dicembre 2026 — preflight attivazione Analytics first-party
 
 Owner conferma import dello schema dedicato e modifica Iubenda. Verifica diretta Privacy Policy e Cookie Policy entrambe HTTP 200, ultima modifica 26 dicembre 2026, servizio Statistiche first-party e descrizione di finalità, aggregazione, durata, revoca e assenza identificativi. Consegnati archivi local-only ATTIVAZIONE e DISATTIVAZIONE, un file di configurazione ciascuno, CRC e hash verificati; non modificano il source tree e non contengono segreti. Nessuna attivazione automatica; schema DB e pannello Admin autenticato ancora da verificare. Attesa conferma installazione e collaudo effettivo CMP, rifiuto, consenso e revoca. 5.5.5 resta 2/4, macro 5.5 75%. [QA pubblica](https://github.com/staffyouandus-creator/DF-Project-QA/commit/5077b0123fdbe5231421da8aa7382581025229e1).
